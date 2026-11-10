@@ -1,0 +1,15 @@
+# Java / Maven
+**/target/
+
+# Android
+**/build/
+local.properties
+*.iml
+.idea/
+
+# VS Code
+.vscode/
+
+# Secrets and local configuration
+.env
+application-local.properties
