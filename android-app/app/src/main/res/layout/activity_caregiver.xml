@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/canvas" android:orientation="vertical">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="18dp" android:background="@color/surface" android:orientation="horizontal"
+        android:gravity="center_vertical">
+        <TextView android:id="@+id/backToPatient" android:layout_width="50dp"
+            android:layout_height="48dp" android:gravity="center" android:text="‹"
+            android:textSize="34sp" android:textColor="@color/blue"
+            android:contentDescription="Return to patient dashboard"
+            android:clickable="true" android:focusable="true"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Caregiver Overview"
+            android:textColor="@color/text_primary" android:textStyle="bold" android:textSize="21sp"/>
+        <TextView android:id="@+id/caregiverAvatar" android:layout_width="48dp"
+            android:layout_height="48dp" android:background="@drawable/bg_circle"
+            android:gravity="center" android:text="CG" android:textSize="16sp"
+            android:textStyle="bold" android:textColor="@color/blue"
+            android:contentDescription="Caregiver profile and sign out"
+            android:clickable="true" android:focusable="true"/>
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:padding="18dp" android:paddingBottom="32dp" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Welcome, Demo Caregiver!" android:textColor="@color/navy"
+                android:textStyle="bold" android:textSize="27sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="7dp" android:text="Here is an overview of your patients."
+                android:textColor="@color/text_muted" android:textSize="16sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="9dp" android:text="DEMO DATA ONLY • No real patients or monitoring"
+                android:textColor="@color/blue" android:textSize="12sp" android:textStyle="bold"/>
+
+            <LinearLayout android:id="@+id/alertBanner" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="20dp"
+                android:padding="16dp" android:background="@drawable/bg_alert_card"
+                android:orientation="vertical" android:visibility="gone"
+                android:clickable="true" android:focusable="true"
+                android:contentDescription="Open simulated emergency alert">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="DEMO EMERGENCY ALERT" android:textColor="@color/red"
+                    android:textStyle="bold" android:textSize="18sp"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp" android:text="Patient 1 — simulated high heart rate (160 bpm). Tap for options."
+                    android:textColor="@color/text_primary" android:textSize="15sp"/>
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="22dp" android:text="Monitored patients"
+                android:textColor="@color/text_primary" android:textStyle="bold" android:textSize="20sp"/>
+
+            <LinearLayout android:id="@+id/patientCard1" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="13dp"
+                android:background="@drawable/bg_card" android:padding="16dp"
+                android:orientation="vertical" android:clickable="true" android:focusable="true"
+                android:contentDescription="Open Patient 1 vitals">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Last measured: Today, 8:45 AM (demo)" android:textSize="12sp"
+                    android:textColor="@color/text_muted"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:text="Patient 1   ›" android:textSize="21sp"
+                    android:textStyle="bold" android:textColor="@color/navy"/>
+                <include layout="@layout/patient_1_vitals"/>
+                <TextView android:id="@+id/patient1Status" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="9dp"
+                    android:text="Demo readings" android:textColor="@color/text_muted" android:textSize="13sp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/patientCard2" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="15dp"
+                android:background="@drawable/bg_card" android:padding="16dp"
+                android:orientation="vertical" android:clickable="true" android:focusable="true"
+                android:contentDescription="Open Patient 2 vitals">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Last measured: Today, 8:30 AM (demo)" android:textSize="12sp"
+                    android:textColor="@color/text_muted"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:text="Patient 2   ›" android:textSize="21sp"
+                    android:textStyle="bold" android:textColor="@color/navy"/>
+                <include layout="@layout/patient_2_vitals"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="9dp" android:text="Demo readings" android:textColor="@color/text_muted" android:textSize="13sp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/patientCard3" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="15dp"
+                android:background="@drawable/bg_card" android:padding="16dp"
+                android:orientation="vertical" android:clickable="true" android:focusable="true"
+                android:contentDescription="Open Patient 3 vitals">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Last measured: Today, 8:10 AM (demo)" android:textSize="12sp"
+                    android:textColor="@color/text_muted"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:text="Patient 3   ›" android:textSize="21sp"
+                    android:textStyle="bold" android:textColor="@color/navy"/>
+                <include layout="@layout/patient_3_vitals"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="9dp" android:text="Demo readings" android:textColor="@color/text_muted" android:textSize="13sp"/>
+            </LinearLayout>
+
+            <TextView android:id="@+id/simulateAlertButton" android:layout_width="match_parent"
+                android:layout_height="52dp" android:layout_marginTop="22dp"
+                android:gravity="center" android:background="@drawable/bg_alert_button"
+                android:text="Simulate emergency alert" android:textColor="@android:color/white"
+                android:textStyle="bold" android:textSize="16sp"
+                android:contentDescription="Trigger a test alert for Patient 1"
+                android:clickable="true" android:focusable="true"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:text="For classroom demonstration only. This button does not call emergency services."
+                android:textColor="@color/text_muted" android:textSize="12sp"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

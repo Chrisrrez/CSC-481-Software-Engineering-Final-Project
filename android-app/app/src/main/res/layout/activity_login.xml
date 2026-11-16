@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:background="@color/canvas">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="260dp"
+            android:background="@drawable/bg_header" android:orientation="vertical"
+            android:paddingStart="30dp" android:paddingEnd="30dp" android:gravity="bottom"
+            android:paddingBottom="45dp">
+            <ImageView android:layout_width="64dp" android:layout_height="64dp"
+                android:src="@drawable/ic_heart" android:contentDescription="Health Alert heart logo"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:text="Health Alert" android:textSize="32sp"
+                android:textStyle="bold" android:textColor="@color/navy"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="5dp" android:text="Your health, at a glance"
+                android:textColor="@color/text_muted" android:textSize="15sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:paddingStart="28dp" android:paddingEnd="28dp" android:paddingTop="32dp"
+            android:paddingBottom="24dp" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Welcome back!" android:textSize="28sp" android:textColor="@color/text_primary"
+                android:textStyle="bold"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:text="Sign in to view your vitals"
+                android:textSize="16sp" android:textColor="@color/text_muted"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="26dp" android:text="Email address" android:textStyle="bold"
+                android:textSize="15sp" android:textColor="@color/text_primary"/>
+            <EditText android:id="@+id/emailInput" android:layout_width="match_parent"
+                android:layout_height="56dp" android:layout_marginTop="8dp"
+                android:background="@drawable/bg_field" android:paddingStart="16dp"
+                android:paddingEnd="16dp" android:singleLine="true"
+                android:inputType="textEmailAddress" android:textSize="17sp"
+                android:hint="Email address" android:autofillHints="emailAddress"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="22dp" android:text="Password" android:textStyle="bold"
+                android:textSize="15sp" android:textColor="@color/text_primary"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+                android:layout_marginTop="8dp" android:orientation="horizontal"
+                android:gravity="center_vertical" android:background="@drawable/bg_field">
+                <EditText android:id="@+id/passwordInput" android:layout_width="0dp"
+                    android:layout_height="match_parent" android:layout_weight="1"
+                    android:paddingStart="16dp" android:paddingEnd="8dp"
+                    android:background="@android:color/transparent" android:textSize="17sp"
+                    android:inputType="textPassword" android:hint="Password" android:singleLine="true"
+                    android:autofillHints="password"/>
+                <TextView android:id="@+id/togglePassword" android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:minWidth="65dp"
+                    android:gravity="center" android:text="Show" android:textSize="14sp"
+                    android:textColor="@color/blue" android:clickable="true" android:focusable="true"
+                    android:contentDescription="Show or hide password"/>
+            </LinearLayout>
+            <TextView android:id="@+id/forgotPassword" android:layout_width="wrap_content"
+                android:layout_height="48dp" android:layout_gravity="end" android:gravity="center_vertical"
+                android:text="Forgot password?" android:textColor="@color/blue" android:textSize="15sp"
+                android:clickable="true" android:focusable="true"/>
+            <Button android:id="@+id/signInButton" android:layout_width="match_parent"
+                android:layout_height="56dp" android:layout_marginTop="10dp"
+                android:backgroundTint="@color/blue" android:text="Sign In"
+                android:textAllCaps="false" android:textColor="#FFFFFF" android:textSize="18sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="24dp" android:gravity="center"
+                android:text="DEMO MODE — no real account required"
+                android:textColor="@color/text_muted" android:textSize="13sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:gravity="center"
+                android:text="Use demo@healthalert.test / Demo1234"
+                android:textColor="@color/text_muted" android:textSize="13sp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
