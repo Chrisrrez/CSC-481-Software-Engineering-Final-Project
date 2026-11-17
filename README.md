@@ -24,11 +24,11 @@ Health Alert is an Android application designed to help elderly patients monitor
 ## Development Progress
 
 - [x] Initial repository setup
-- [-] Android project created
+- [x] Android project created
 - [-] Spring Boot backend created
-- [ ] Patient dashboard
-- [ ] Caregiver dashboard
-- [ ] PostgreSQL integration
-- [ ] Login and registration
+- [x] Patient dashboard
+- [x] Caregiver dashboard
+- [x] PostgreSQL integration
+- [x] Login and registration
 - [ ] Health monitoring
 - [ ] Emergency alerts
