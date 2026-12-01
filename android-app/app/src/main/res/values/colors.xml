@@ -1,12 +1,1 @@
-<resources>
-    <color name="navy">#173A63</color>
-    <color name="blue">#2463A6</color>
-    <color name="blue_light">#EAF4FF</color>
-    <color name="canvas">#F7FAFD</color>
-    <color name="surface">#FFFFFF</color>
-    <color name="text_primary">#1A3047</color>
-    <color name="text_muted">#637589</color>
-    <color name="border">#DFE8F1</color>
-    <color name="green">#209D72</color>
-    <color name="red">#C75A4A</color>
-</resources>
+<resources><color name="blue">#1766C1</color><color name="text_primary">#182B43</color><color name="text_muted">#52677D</color><color name="red">#B42318</color></resources>

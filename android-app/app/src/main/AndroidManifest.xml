@@ -1,19 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <application
-        android:allowBackup="false"
-        android:label="@string/app_name"
-        android:icon="@drawable/ic_heart"
-        android:roundIcon="@drawable/ic_heart"
-        android:theme="@style/Theme.HealthAlert"
-        android:supportsRtl="true">
-        <activity android:name=".CaregiverActivity" android:exported="false"/>
-        <activity android:name=".DashboardActivity" android:exported="false"/>
+    <application android:theme="@style/AppTheme" android:label="HealthAlert" android:allowBackup="false" android:supportsRtl="true">
+        <activity android:name=".CaregiverLoginActivity" android:exported="false" />
+        <activity android:name=".CaregiverActivity" android:exported="false" />
+        <activity android:name=".DashboardActivity" android:exported="false" />
         <activity android:name=".LoginActivity" android:exported="true">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN"/>
-                <category android:name="android.intent.category.LAUNCHER"/>
-            </intent-filter>
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
         </activity>
     </application>
 </manifest>

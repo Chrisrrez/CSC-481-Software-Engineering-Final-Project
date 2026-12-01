@@ -15,6 +15,9 @@ public class LoginActivity extends Activity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_login);
 
+        findViewById(R.id.caregiverLoginLink).setOnClickListener(view ->
+                startActivity(new Intent(this, CaregiverLoginActivity.class)));
+
         EditText email = findViewById(R.id.emailInput);
         EditText password = findViewById(R.id.passwordInput);
         TextView showPassword = findViewById(R.id.togglePassword);

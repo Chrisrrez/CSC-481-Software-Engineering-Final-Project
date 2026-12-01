@@ -1,253 +1,91 @@
-<?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent" android:layout_height="match_parent"
-    android:fillViewport="true" android:background="@color/canvas">
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:orientation="vertical" android:paddingBottom="28dp">
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="18dp"
-            android:paddingBottom="15dp" android:gravity="center_vertical"
-            android:background="@color/surface" android:orientation="horizontal">
-            <TextView android:id="@+id/profileButton" android:layout_width="46dp"
-                android:layout_height="46dp" android:background="@drawable/bg_circle"
-                android:gravity="center" android:text="P" android:textStyle="bold" android:textSize="22sp"
-                android:textColor="@color/blue" android:contentDescription="Open profile"
-                android:clickable="true" android:focusable="true"/>
-            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                android:layout_weight="1" android:layout_marginStart="10dp" android:orientation="vertical">
-                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:text="Good day," android:textSize="13sp" android:textColor="@color/text_muted"/>
-                <TextView android:id="@+id/patientName" android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" android:text="Test Patient" android:textSize="18sp"
-                    android:textStyle="bold" android:textColor="@color/text_primary"/>
-            </LinearLayout>
-            <TextView android:id="@+id/measureButton" android:layout_width="wrap_content"
-                android:layout_height="46dp" android:paddingStart="15dp" android:paddingEnd="15dp"
-                android:gravity="center" android:background="@drawable/bg_selected_pill"
-                android:text="Measure" android:textStyle="bold" android:textColor="@color/blue"
-                android:textSize="15sp" android:clickable="true" android:focusable="true"/>
-            <TextView android:id="@+id/caregiverButton" android:layout_width="48dp"
-                android:layout_height="46dp" android:layout_marginStart="8dp"
-                android:background="@drawable/bg_outline_pill" android:gravity="center"
-                android:text="CG" android:textStyle="bold" android:textColor="@color/navy"
-                android:textSize="15sp" android:contentDescription="Caregiver view"
-                android:clickable="true" android:focusable="true"/>
-        </LinearLayout>
-        <View android:layout_width="match_parent" android:layout_height="1dp"
-            android:background="@color/border"/>
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:orientation="vertical" android:paddingStart="18dp" android:paddingEnd="18dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:layout_marginTop="23dp" android:orientation="horizontal">
-                <TextView android:id="@+id/vitalsTab" android:layout_width="0dp" android:layout_height="50dp"
-                    android:layout_weight="1" android:gravity="center" android:background="@drawable/bg_selected_pill"
-                    android:text="My Vitals" android:textSize="17sp" android:textStyle="bold"
-                    android:textColor="@color/blue" android:clickable="true" android:focusable="true"/>
-                <TextView android:id="@+id/insightsTab" android:layout_width="0dp" android:layout_height="50dp"
-                    android:layout_weight="1" android:layout_marginStart="12dp" android:gravity="center"
-                    android:background="@drawable/bg_outline_pill" android:text="Insights"
-                    android:textSize="17sp" android:textStyle="bold" android:textColor="@color/text_primary"
-                    android:clickable="true" android:focusable="true"/>
-            </LinearLayout>
-            <LinearLayout android:id="@+id/vitalsContainer" android:layout_width="match_parent"
-                android:layout_height="wrap_content" android:orientation="vertical">
-                <TextView android:id="@+id/lastMeasured" android:layout_width="match_parent"
-                    android:layout_height="wrap_content" android:layout_marginTop="21dp"
-                    android:text="Last measured: Not yet" android:textSize="14sp"
-                    android:textColor="@color/text_muted"/>
-<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:layout_marginTop="14dp">
-<LinearLayout android:id="@+id/cardHeartRate" android:layout_width="0dp"
-                android:layout_height="176dp" android:layout_weight="1" android:orientation="vertical"
-                android:padding="14dp" android:background="@drawable/bg_card"
-                android:clickable="true" android:focusable="true"
-                android:contentDescription="View Heart Rate details">
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:text="Heart Rate  ›" android:textColor="@color/text_primary"
-                    android:textStyle="bold" android:textSize="16sp" android:maxLines="2"/>
-                <TextView android:id="@+id/valueHeartRate" android:layout_width="match_parent"
-                    android:layout_height="wrap_content" android:layout_marginTop="15dp"
-                    android:text="78 bpm" android:textColor="@color/navy" android:textSize="24sp"
-                    android:textStyle="bold" android:maxLines="1"/>
-                <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1"/>
-                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:gravity="center_vertical" android:orientation="horizontal">
-                    <View android:layout_width="9dp" android:layout_height="9dp"
-                        android:background="@drawable/bg_green_dot"/>
-                    <TextView android:id="@+id/statusHeartRate" android:layout_width="wrap_content"
-                        android:layout_height="wrap_content" android:layout_marginStart="7dp"
-                        android:text="Demo" android:textSize="13sp"
-                        android:textColor="@color/text_muted"/>
-                </LinearLayout>
-            </LinearLayout>
-<Space android:layout_width="12dp" android:layout_height="1dp"/>
-<LinearLayout android:id="@+id/cardOxygen" android:layout_width="0dp"
-                android:layout_height="176dp" android:layout_weight="1" android:orientation="vertical"
-                android:padding="14dp" android:background="@drawable/bg_card"
-                android:clickable="true" android:focusable="true"
-                android:contentDescription="View Oxygen levels details">
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:text="Oxygen levels  ›" android:textColor="@color/text_primary"
-                    android:textStyle="bold" android:textSize="16sp" android:maxLines="2"/>
-                <TextView android:id="@+id/valueOxygen" android:layout_width="match_parent"
-                    android:layout_height="wrap_content" android:layout_marginTop="15dp"
-                    android:text="97%" android:textColor="@color/navy" android:textSize="24sp"
-                    android:textStyle="bold" android:maxLines="1"/>
-                <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1"/>
-                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:gravity="center_vertical" android:orientation="horizontal">
-                    <View android:layout_width="9dp" android:layout_height="9dp"
-                        android:background="@drawable/bg_green_dot"/>
-                    <TextView android:id="@+id/statusOxygen" android:layout_width="wrap_content"
-                        android:layout_height="wrap_content" android:layout_marginStart="7dp"
-                        android:text="Demo" android:textSize="13sp"
-                        android:textColor="@color/text_muted"/>
-                </LinearLayout>
-            </LinearLayout>
-</LinearLayout>
-<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:layout_marginTop="14dp">
-<LinearLayout android:id="@+id/cardBloodPressure" android:layout_width="0dp"
-                android:layout_height="176dp" android:layout_weight="1" android:orientation="vertical"
-                android:padding="14dp" android:background="@drawable/bg_card"
-                android:clickable="true" android:focusable="true"
-                android:contentDescription="View Blood pressure details">
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:text="Blood pressure  ›" android:textColor="@color/text_primary"
-                    android:textStyle="bold" android:textSize="16sp" android:maxLines="2"/>
-                <TextView android:id="@+id/valueBloodPressure" android:layout_width="match_parent"
-                    android:layout_height="wrap_content" android:layout_marginTop="15dp"
-                    android:text="120/80" android:textColor="@color/navy" android:textSize="24sp"
-                    android:textStyle="bold" android:maxLines="1"/>
-                <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1"/>
-                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:gravity="center_vertical" android:orientation="horizontal">
-                    <View android:layout_width="9dp" android:layout_height="9dp"
-                        android:background="@drawable/bg_green_dot"/>
-                    <TextView android:id="@+id/statusBloodPressure" android:layout_width="wrap_content"
-                        android:layout_height="wrap_content" android:layout_marginStart="7dp"
-                        android:text="Demo" android:textSize="13sp"
-                        android:textColor="@color/text_muted"/>
-                </LinearLayout>
-            </LinearLayout>
-<Space android:layout_width="12dp" android:layout_height="1dp"/>
-<LinearLayout android:id="@+id/cardHRV" android:layout_width="0dp"
-                android:layout_height="176dp" android:layout_weight="1" android:orientation="vertical"
-                android:padding="14dp" android:background="@drawable/bg_card"
-                android:clickable="true" android:focusable="true"
-                android:contentDescription="View HR variability details">
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:text="HR variability  ›" android:textColor="@color/text_primary"
-                    android:textStyle="bold" android:textSize="16sp" android:maxLines="2"/>
-                <TextView android:id="@+id/valueHRV" android:layout_width="match_parent"
-                    android:layout_height="wrap_content" android:layout_marginTop="15dp"
-                    android:text="42 ms" android:textColor="@color/navy" android:textSize="24sp"
-                    android:textStyle="bold" android:maxLines="1"/>
-                <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1"/>
-                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:gravity="center_vertical" android:orientation="horizontal">
-                    <View android:layout_width="9dp" android:layout_height="9dp"
-                        android:background="@drawable/bg_green_dot"/>
-                    <TextView android:id="@+id/statusHRV" android:layout_width="wrap_content"
-                        android:layout_height="wrap_content" android:layout_marginStart="7dp"
-                        android:text="Demo" android:textSize="13sp"
-                        android:textColor="@color/text_muted"/>
-                </LinearLayout>
-            </LinearLayout>
-</LinearLayout>
-<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:layout_marginTop="14dp">
-<LinearLayout android:id="@+id/cardPulsePressure" android:layout_width="0dp"
-                android:layout_height="176dp" android:layout_weight="1" android:orientation="vertical"
-                android:padding="14dp" android:background="@drawable/bg_card"
-                android:clickable="true" android:focusable="true"
-                android:contentDescription="View Pulse pressure details">
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:text="Pulse pressure  ›" android:textColor="@color/text_primary"
-                    android:textStyle="bold" android:textSize="16sp" android:maxLines="2"/>
-                <TextView android:id="@+id/valuePulsePressure" android:layout_width="match_parent"
-                    android:layout_height="wrap_content" android:layout_marginTop="15dp"
-                    android:text="40 mmHg" android:textColor="@color/navy" android:textSize="24sp"
-                    android:textStyle="bold" android:maxLines="1"/>
-                <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1"/>
-                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:gravity="center_vertical" android:orientation="horizontal">
-                    <View android:layout_width="9dp" android:layout_height="9dp"
-                        android:background="@drawable/bg_green_dot"/>
-                    <TextView android:id="@+id/statusPulsePressure" android:layout_width="wrap_content"
-                        android:layout_height="wrap_content" android:layout_marginStart="7dp"
-                        android:text="Demo" android:textSize="13sp"
-                        android:textColor="@color/text_muted"/>
-                </LinearLayout>
-            </LinearLayout>
-<Space android:layout_width="12dp" android:layout_height="1dp"/>
-<LinearLayout android:id="@+id/cardArterialPressure" android:layout_width="0dp"
-                android:layout_height="176dp" android:layout_weight="1" android:orientation="vertical"
-                android:padding="14dp" android:background="@drawable/bg_card"
-                android:clickable="true" android:focusable="true"
-                android:contentDescription="View Arterial pressure details">
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:text="Arterial pressure  ›" android:textColor="@color/text_primary"
-                    android:textStyle="bold" android:textSize="16sp" android:maxLines="2"/>
-                <TextView android:id="@+id/valueArterialPressure" android:layout_width="match_parent"
-                    android:layout_height="wrap_content" android:layout_marginTop="15dp"
-                    android:text="93 mmHg" android:textColor="@color/navy" android:textSize="24sp"
-                    android:textStyle="bold" android:maxLines="1"/>
-                <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1"/>
-                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:gravity="center_vertical" android:orientation="horizontal">
-                    <View android:layout_width="9dp" android:layout_height="9dp"
-                        android:background="@drawable/bg_green_dot"/>
-                    <TextView android:id="@+id/statusArterialPressure" android:layout_width="wrap_content"
-                        android:layout_height="wrap_content" android:layout_marginStart="7dp"
-                        android:text="Demo" android:textSize="13sp"
-                        android:textColor="@color/text_muted"/>
-                </LinearLayout>
-            </LinearLayout>
-</LinearLayout>
-
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:layout_marginTop="24dp" android:text="Advanced metrics"
-                    android:textColor="@color/text_primary" android:textSize="23sp"
-                    android:textStyle="bold"/>
-                <LinearLayout android:id="@+id/healthTipsCard" android:layout_width="match_parent"
-                    android:layout_height="wrap_content" android:minHeight="148dp"
-                    android:layout_marginTop="15dp" android:orientation="vertical"
-                    android:padding="18dp" android:background="@drawable/bg_card"
-                    android:clickable="true" android:focusable="true">
-                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:text="Health tips  ›" android:textColor="@color/text_primary"
-                        android:textStyle="bold" android:textSize="20sp"/>
-                    <TextView android:id="@+id/healthTip" android:layout_width="match_parent"
-                        android:layout_height="wrap_content" android:layout_marginTop="16dp"
-                        android:text="Build small healthy habits each day."
-                        android:textColor="@color/text_muted" android:textSize="16sp"/>
-                </LinearLayout>
-            </LinearLayout>
-            <LinearLayout android:id="@+id/insightsContainer" android:layout_width="match_parent"
-                android:layout_height="wrap_content" android:layout_marginTop="22dp"
-                android:orientation="vertical" android:visibility="gone">
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:text="Your insights" android:textSize="24sp" android:textStyle="bold"
-                    android:textColor="@color/text_primary"/>
-                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp" android:text="A quick look at the current simulated readings."
-                    android:textSize="16sp" android:textColor="@color/text_muted"/>
-                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:layout_marginTop="18dp" android:background="@drawable/bg_card"
-                    android:padding="20dp" android:orientation="vertical">
-                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:text="Latest measurement summary" android:textStyle="bold"
-                        android:textColor="@color/text_primary" android:textSize="20sp"/>
-                    <TextView android:id="@+id/insightsSummary" android:layout_width="match_parent"
-                        android:layout_height="wrap_content" android:layout_marginTop="16dp"
-                        android:text="Tap Measure to generate an example reading."
-                        android:textSize="17sp" android:textColor="@color/text_muted"/>
-                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:layout_marginTop="16dp" android:text="Demonstration only. No medical interpretation is provided."
-                        android:textColor="@color/text_muted" android:textSize="14sp"/>
-                </LinearLayout>
-            </LinearLayout>
-        </LinearLayout>
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#F2F6FC">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+      <ImageView android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_person" android:background="@drawable/bg_person" android:padding="10dp" android:contentDescription="Profile" android:id="@+id/profileButton" android:clickable="true" android:focusable="true" />
+      <Space android:layout_width="10dp" android:layout_height="1dp" />
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_weight="1">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="HealthAlert" android:textSize="22sp" android:textColor="@color/text_primary" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Patient dashboard" android:textSize="13sp" android:textColor="@color/text_muted" />
+      </LinearLayout>
+      <TextView android:layout_width="48dp" android:layout_height="48dp" android:id="@+id/caregiverButton" android:text="CG" android:textSize="15sp" android:textStyle="bold" android:gravity="center" android:textColor="@color/blue" android:background="@drawable/bg_outline_pill" android:clickable="true" android:focusable="true" />
     </LinearLayout>
+    <Space android:layout_width="1dp" android:layout_height="20dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_hero" android:padding="16dp">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your health at a glance" android:textSize="21sp" android:textColor="@color/text_primary" android:textStyle="bold" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="No readings yet" android:textSize="13sp" android:textColor="@color/text_muted" android:id="@+id/lastMeasured" />
+      <Space android:layout_width="1dp" android:layout_height="12dp" />
+      <TextView android:layout_width="match_parent" android:layout_height="48dp" android:id="@+id/measureButton" android:text="+  Measure" android:textSize="15sp" android:textStyle="bold" android:gravity="center" android:textColor="#FFFFFF" android:background="@drawable/bg_primary" android:clickable="true" android:focusable="true" />
+    </LinearLayout>
+    <Space android:layout_width="1dp" android:layout_height="18dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+      <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="My Vitals" android:textSize="16sp" android:textColor="@color/text_primary" android:id="@+id/vitalsTab" android:textStyle="bold" android:layout_weight="1" android:gravity="center" android:padding="12dp" android:background="@drawable/bg_selected_pill" />
+      <Space android:layout_width="10dp" android:layout_height="1dp" />
+      <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Insights" android:textSize="16sp" android:textColor="@color/text_primary" android:id="@+id/insightsTab" android:textStyle="bold" android:layout_weight="1" android:gravity="center" android:padding="12dp" android:background="@drawable/bg_outline_pill" />
+    </LinearLayout>
+    <Space android:layout_width="1dp" android:layout_height="12dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/vitalsContainer">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_height="154dp" android:orientation="vertical" android:layout_weight="1" android:id="@+id/cardHeartRate" android:background="@drawable/bg_card" android:padding="14dp">
+          <ImageView android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_heart" android:background="@drawable/bg_heart" android:padding="10dp" android:contentDescription="@null" />
+          <Space android:layout_width="1dp" android:layout_height="8dp" />
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Heart rate" android:textSize="13sp" android:textColor="@color/text_muted" />
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="--" android:textSize="21sp" android:textColor="@color/text_primary" android:id="@+id/valueHeartRate" android:textStyle="bold" />
+        </LinearLayout>
+        <Space android:layout_width="10dp" android:layout_height="1dp" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="154dp" android:orientation="vertical" android:layout_weight="1" android:id="@+id/cardOxygen" android:background="@drawable/bg_card" android:padding="14dp">
+          <ImageView android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_oxygen" android:background="@drawable/bg_oxygen" android:padding="10dp" android:contentDescription="@null" />
+          <Space android:layout_width="1dp" android:layout_height="8dp" />
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Oxygen level" android:textSize="13sp" android:textColor="@color/text_muted" />
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="--" android:textSize="21sp" android:textColor="@color/text_primary" android:id="@+id/valueOxygen" android:textStyle="bold" />
+        </LinearLayout>
+      </LinearLayout>
+      <Space android:layout_width="1dp" android:layout_height="12dp" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_height="154dp" android:orientation="vertical" android:layout_weight="1" android:id="@+id/cardBloodPressure" android:background="@drawable/bg_card" android:padding="14dp">
+          <ImageView android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_pressure" android:background="@drawable/bg_pressure" android:padding="10dp" android:contentDescription="@null" />
+          <Space android:layout_width="1dp" android:layout_height="8dp" />
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Blood pressure" android:textSize="13sp" android:textColor="@color/text_muted" />
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="--" android:textSize="21sp" android:textColor="@color/text_primary" android:id="@+id/valueBloodPressure" android:textStyle="bold" />
+        </LinearLayout>
+        <Space android:layout_width="10dp" android:layout_height="1dp" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="154dp" android:orientation="vertical" android:layout_weight="1" android:id="@+id/cardHRV" android:background="@drawable/bg_card" android:padding="14dp">
+          <ImageView android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_wave" android:background="@drawable/bg_wave" android:padding="10dp" android:contentDescription="@null" />
+          <Space android:layout_width="1dp" android:layout_height="8dp" />
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="HR variability" android:textSize="13sp" android:textColor="@color/text_muted" />
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="--" android:textSize="21sp" android:textColor="@color/text_primary" android:id="@+id/valueHRV" android:textStyle="bold" />
+        </LinearLayout>
+      </LinearLayout>
+      <Space android:layout_width="1dp" android:layout_height="12dp" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Advanced metrics" android:textSize="19sp" android:textColor="@color/text_primary" android:textStyle="bold" />
+      <Space android:layout_width="1dp" android:layout_height="8dp" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_height="154dp" android:orientation="vertical" android:layout_weight="1" android:id="@+id/cardPulsePressure" android:background="@drawable/bg_card" android:padding="14dp">
+          <ImageView android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_pressure" android:background="@drawable/bg_pressure" android:padding="10dp" android:contentDescription="@null" />
+          <Space android:layout_width="1dp" android:layout_height="8dp" />
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pulse pressure" android:textSize="13sp" android:textColor="@color/text_muted" />
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="--" android:textSize="21sp" android:textColor="@color/text_primary" android:id="@+id/valuePulsePressure" android:textStyle="bold" />
+        </LinearLayout>
+        <Space android:layout_width="10dp" android:layout_height="1dp" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="154dp" android:orientation="vertical" android:layout_weight="1" android:id="@+id/cardArterialPressure" android:background="@drawable/bg_card" android:padding="14dp">
+          <ImageView android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_wave" android:background="@drawable/bg_wave" android:padding="10dp" android:contentDescription="@null" />
+          <Space android:layout_width="1dp" android:layout_height="8dp" />
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Mean arterial pressure" android:textSize="13sp" android:textColor="@color/text_muted" />
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="--" android:textSize="21sp" android:textColor="@color/text_primary" android:id="@+id/valueArterialPressure" android:textStyle="bold" />
+        </LinearLayout>
+      </LinearLayout>
+      <Space android:layout_width="1dp" android:layout_height="12dp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/insightsContainer" android:visibility="gone" android:background="@drawable/bg_card" android:padding="18dp">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Latest readings" android:textSize="21sp" android:textColor="@color/text_primary" android:textStyle="bold" />
+      <Space android:layout_width="1dp" android:layout_height="12dp" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="No readings entered yet." android:textSize="16sp" android:textColor="@color/text_primary" android:id="@+id/insightsSummary" />
+    </LinearLayout>
+    <Space android:layout_width="1dp" android:layout_height="12dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/healthTipsCard" android:background="@drawable/bg_card" android:padding="18dp">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Health tips" android:textSize="19sp" android:textColor="@color/text_primary" android:textStyle="bold" />
+      <Space android:layout_width="1dp" android:layout_height="6dp" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="15sp" android:textColor="@color/text_muted" android:id="@+id/healthTip" />
+    </LinearLayout>
+  </LinearLayout>
 </ScrollView>
